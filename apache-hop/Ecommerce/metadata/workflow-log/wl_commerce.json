@@ -1,0 +1,14 @@
+{
+  "virtualPath": "",
+  "logLevel": "ERROR",
+  "failParentOnLoggingFailure": false,
+  "loggingParentsOnly": false,
+  "name": "wl_commerce",
+  "workflowToLog": [],
+  "intervalInSeconds": "30",
+  "executingPeriodically": false,
+  "pipelineFilename": "pl_capture_workflow_log.hpl",
+  "executingAtEnd": true,
+  "enabled": false,
+  "executingAtStart": true
+}

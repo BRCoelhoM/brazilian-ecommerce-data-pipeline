@@ -1,0 +1,65 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: "Dimensão de clientes do e-commerce."
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+         
+
+  - name: dim_products
+    description: "Dimensão de produtos do e-commerce."
+    columns:
+      - name: product_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_sellers
+    description: "Dimensão de vendedores do e-commerce."
+    columns:
+      - name: seller_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: dim_calendario
+    description: "Dimensão de calendário."
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: data
+        data_type: date
+        data_tests:
+          - unique
+          - not_null
+
+      - name: date_key
+        data_type: int
+        constraints:
+          - type: not_null
+        data_tests:
+          - unique
+          - not_null
+
+      - name: anomes
+        data_type: int
+
+      - name: ano
+        data_type: int
+
+      - name: mes
+        data_type: int
+
+      - name: dia
+        data_type: int
+
+      - name: diasemana
+        data_type: int
+
+      - name: diautil
+        data_type: int

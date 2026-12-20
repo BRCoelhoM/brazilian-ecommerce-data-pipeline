@@ -1,0 +1,46 @@
+{
+  "virtualPath": "",
+  "logLevel": "BASIC",
+  "pipelinesToLog": [
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_customers.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_orders.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_geolocation.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_order_items.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_order_payments.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_order_reviews.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_products.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_sellers.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/raw_to_staging/raw_to_staging_product_category_translation.hpl"
+    },
+    {
+      "pipelineToLogFilename": "${PROJECT_HOME}/Pipelines/staging/pl_stg_calendario.hpl"
+    }
+  ],
+  "failParentOnLoggingFailure": false,
+  "loggingParentsOnly": false,
+  "name": "plog_ecommerce",
+  "intervalInSeconds": "30",
+  "executingPeriodically": false,
+  "pipelineFilename": "${PROJECT_HOME}/Pipelines/logging/pl_capture_pipeline_log.hpl",
+  "executingAtEnd": true,
+  "enabled": true,
+  "executingAtStart": true
+}
+
