@@ -123,8 +123,8 @@ A proposta é transformar os dados modelados no Data Warehouse em indicadores qu
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/BRCoelhoM/Teste_Engenharia_Dados.git
-cd Teste_Engenharia_Dados
+git clone https://github.com/BRCoelhoM/brazilian-ecommerce-data-pipeline.git
+cd brazilian-ecommerce-data-pipelines
 ```
 
 ### 2. Configurar o ambiente Python
